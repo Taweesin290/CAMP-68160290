@@ -4,10 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <title>My Profile</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
 
     <style>
         body {
-            font-family: Arial, sans-serif;
+            font-family: 'Kanit', sans-serif;
             background: linear-gradient(to right, #141e30, #243b55);
             text-align: center;
             padding: 50px;
